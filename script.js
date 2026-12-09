@@ -20,7 +20,15 @@ const HIDDEN_SURPRISE_MESSAGE = "The best part of every day is getting to share 
 const PHOTOS = [
   { filename: "jennyp1.jpeg", caption: "wow you were definitely feeling sexy here" },
   { filename: "jennyp2.jpeg", caption: "sexy jenny OMG!!" },
-  { filename: "jennyp3.jpeg", caption: "A moment that makes me smile" }
+  { filename: "jennyp4.jpeg", caption: "hehehehe" },
+  { filename: "jennyp5.jpeg", caption: "flower girl🤭 " },
+  { filename: "jennyp6.jpeg", caption: "eiiiii chilll err🤭 " },
+  { filename: "jennyp7.jpeg", caption: "not sorry for this btw🤭🙃 " },
+  { filename: "jennyp8.jpeg" },
+  { filename: "jennyp9.jpeg"},
+  { filename: "jennyp10.jpeg", caption: "so much for i don't have any pictures🤧😒 " },
+  { filename: "jennyp11.jpeg"},
+
 ];
 
 // Add one object per video. The filename must match the file inside videos/.
@@ -29,7 +37,17 @@ const VIDEOS = [
   { filename: "jennyv2.mp4", description: "wowwwwwwww" },
   { filename: "jennyv3.mp4", description: "you definitely thought you were Cardi B here" },
   { filename: "jennyv4.mp4"},
-  { filename: "jennyv5.mp4"}
+  { filename: "jennyv5.mp4", description: "LOOK AT THE GLOWWWW UPPPPP!!!!!😍😍😍😍"},
+  { filename: "jennyv6.mp4"},
+  { filename: "jennyv7.mp4"},
+  { filename: "jennyv8.mp4"},
+  { filename: "jennyv9.mp4", description: "SEXY JENNYYYYY!!!😍"},
+  { filename: "jennyv10.mp4", description: "DAmnnnnn she still sexyyy"},
+  { filename: "jennyv11.mp4", description: "OMGGGGGG she's tooo sexyyyy!!😍"},
+  { filename: "jennyv12.mp4", description: "Some lover girl bi oooooo 🥲"},
+  { filename: "jennyv13.mp4", description: "When tf did you start wearing makeup😳😍"},
+  { filename: "jennyv14.mp4"},
+  { filename: "jennyv15.mp4"}
 ];
 
 // Change this to the name of your MP3 file inside audio/.
