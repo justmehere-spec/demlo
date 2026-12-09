@@ -25,7 +25,7 @@ const PHOTOS = [
   { filename: "jennyp6.jpeg", caption: "eiiiii chilll err🤭 " },
   { filename: "jennyp7.jpeg", caption: "not sorry for this btw🤭🙃 " },
   { filename: "jennyp8.jpeg" },
-  { filename: "jennyp9.jpeg"},
+  { filename: "jennyp9.jpeg",caption: "what were you about to say"},
   { filename: "jennyp10.jpeg", caption: "so much for i don't have any pictures🤧😒 " },
   { filename: "jennyp11.jpeg"},
 
@@ -51,7 +51,7 @@ const VIDEOS = [
 ];
 
 // Change this to the name of your MP3 file inside audio/.
-const BACKGROUND_MUSIC_FILENAME = "prettygirlsummer.mp3";
+const BACKGROUND_MUSIC_FILENAME = "jennifer.mp3";
 
 /* =====================================================================
    WEBSITE LOGIC — You usually do not need to edit below this line.
