@@ -5,7 +5,7 @@
    ===================================================================== */
 
 // Birthday details
-const HER_NAME = "Your favorite person";
+const HER_NAME = "JENNIFER";
 const BIRTHDAY_GREETING = "Happy Birthday";
 const INTRO_GREETING = "A day just for you";
 const PERSONAL_LETTER = `I hope your birthday is filled with the same warmth and happiness you bring to everyone around you.
@@ -14,7 +14,7 @@ Thank you for all the laughter, kindness, and little moments that make life bett
 
 You deserve to feel celebrated today and every day.`;
 const FINAL_BIRTHDAY_MESSAGE = "Wishing you the loveliest birthday and a year full of beautiful things.";
-const HIDDEN_SURPRISE_MESSAGE = "The best part of every day is getting to share a little piece of it with you. Happy birthday!";
+const HIDDEN_SURPRISE_MESSAGE = "The best part of every day is getting to share a little piece of it with you. Happy birthday! I FUCKING MISS YOU!!!! PLEASE BE MY BESTFRIEND AGAIN!!";
 
 // Add one object per image. The filename must match the file inside images/.
 const PHOTOS = [
@@ -27,7 +27,9 @@ const PHOTOS = [
 const VIDEOS = [
   { filename: "jennyv1.mp4", description: "awww she's wearing a liverpool jersey" },
   { filename: "jennyv2.mp4", description: "wowwwwwwww" },
-  { filename: "jennyv3.mp4", description: "you definitely thought you were Cardi B here" }
+  { filename: "jennyv3.mp4", description: "you definitely thought you were Cardi B here" },
+  { filename: "jennyv4.mp4"},
+  { filename: "jennyv5.mp4"}
 ];
 
 // Change this to the name of your MP3 file inside audio/.
